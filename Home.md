@@ -4,7 +4,7 @@
 
 ### Installation under Ubuntu
 
-(Tested under Ubuntu 14.04 32-bit and 64-bit)
+(Tested under Ubuntu 14.04, both 32-bit and 64-bit)
 
 There are binary images of built for R 3.1.0
 
