@@ -68,7 +68,7 @@ Note: if you have more versions of Qt5 installed, you may want to temporarily re
 
 In case you have Qt4 installed:
 ```
- install_github('qtpaint', 'ggobi', ref='5a2a5829499526ca629d95ab13090d609695ad91')
+ install_github('qtpaint', 'ggobi', ref='5a2a582')
 ```
 
 In case you have Qt5 installed:
