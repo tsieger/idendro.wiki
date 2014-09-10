@@ -3,12 +3,16 @@
 ## Installation
 
 Here come instructions on how to install `idendro` and its dependencies
-(`Qt`, `qtbase`, `qtpaint`, and `cranvas`).   
+(`Qt`, `qtbase`, `qtpaint`, and `cranvas`).
+
 The original installation instructions for the `idendro` dependencies
 can be found at https://github.com/ggobi/cranvas/wiki. 
 The instructions below can be seen as an alternative for the original
-installation instructions. Below, we also provide binary `qtbase` and
+installation instructions, providing in addition binary `qtbase` and
 `qtpaint` packages for selected configurations.
+
+In case of problems, please contact either the idendro author
+tomas.sieger@seznam.cz, or developers of the respective packages: TODO
 
 ### Installation under Ubuntu
 
@@ -20,6 +24,8 @@ There are binary images of built for R 3(.1.0): TODO
 
 latex is needed to build vignettes for R packages. 
 Note, however, that building vignettes can be disabled by using the argument `build_vignettes=FALSE` to `install_github`.
+
+Issue the following shell commands:
 
 ```
  sudo apt-get install texinfo
@@ -36,7 +42,8 @@ Notes:
 
 (Optional but recommended) Add the CRAN Ubuntu repository to your `/etc/apt/sources.list` file as per the instructions on CRAN.
 
-Then run
+Then issue the following shell commands:
+
 ```
  sudo apt-get update
  sudo apt-get install libqt4-dev qt4-qmake cmake r-base-dev libcurl4-gnutls-dev
@@ -48,7 +55,9 @@ Qt5 (e.g. from here: http://download.qt-project.org/archive/qt/)
 
 **2) Install `qtbase`**
 
-In case you have Qt4 installed:
+**a) In case you have Qt4 installed:**
+
+Issue the following R commands:
 
 ```
  if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
@@ -56,9 +65,9 @@ In case you have Qt4 installed:
  install_github('qtbase', 'ggobi', ref='qt4')
 ```
  
-In case you have Qt5 installed:
+**b) In case you have Qt5 installed:**
 
-* set LD_LIBRARY_PATH and CMAKE_PREFIX_PATH to point to Qt5 libraries and development stuff, respectively, and invoke R.
+* set `LD_LIBRARY_PATH` and `CMAKE_PREFIX_PATH` to point to Qt5 libraries and development stuff, respectively.
 
 On 32-bit system, use:
 ```
@@ -70,7 +79,7 @@ On 64-bit system, use:
  LD_LIBRARY_PATH=<path to Qt5>/5.x/gcc_64/lib CMAKE_PREFIX_PATH=<path to Qt5>/5.x/gcc_64 R
 ```
 
-From R prompt, issue:
+Then issue the following R commands:
 ```
  if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
  library(devtools)
@@ -83,12 +92,12 @@ not accidentally link against these.
 
 **3) Install `qtpaint`**
 
-In case you have Qt4 installed, issue the following R command:
+**a) In case you have Qt4 installed, issue the following R command:**
 ```
  install_github('qtpaint', 'ggobi', ref='5a2a582')
 ```
 
-In case you have Qt5 installed, issue the following R command:
+**b) In case you have Qt5 installed, issue the following R command:**
 ```
  install_github('qtpaint', 'ggobi')
 ```
@@ -107,6 +116,8 @@ Issue the following R commands:
 ```
 
 **5) Install `idendro`**
+
+Issue the following R command:
 
 ```
  install_github('idendro', 'tsieger', args="--no-multiarch")
@@ -141,7 +152,7 @@ Run R 64-bit from command line
 (Running R from command line ensures that `cmake` can be found in `$PATH`; when running from "Applications", 
 `cmake` could not be found.)
 
-Use the `devtools` R package:
+Install and load the `devtools` R package:
 
 ```
 if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
@@ -190,11 +201,13 @@ try to build both the 64-bit and 32-bit versions (and building the 32-bit versio
 
 **4) Install `idendro`**
 
+Issue the following R command:
+
 ```
  install_github('idendro', 'tsieger', args="--no-multiarch")
 ```
 
-**5) Restart R
+**5) Restart R**
 
 Quit and restart R. Without the restart, `Qt` may not work properly, showing multiple warnings starting with
 `QWidget::repaint: Recursive repaint detected`.
@@ -205,6 +218,25 @@ Quit and restart R. Without the restart, `Qt` may not work properly, showing mul
 
 Windows are not supported yet. See
 https://github.com/ggobi/cranvas/wiki for updates.
+
+
+### Running from RStudio
+
+When installing/running from within RStudio, one may experience
+problems loading/running `qtbase`. This can be caused by the fact that
+RStudio comes with its own copy of `Qt`, which can clash with the 
+copy of `Qt` that `qtbase` is linked against.
+
+The solution would be to move the `Qt` provided by RStudio to a place
+where RStudio can't find it. For example, one may want to find the
+directory in which the RStudio binary resides (e.g.
+`/usr/lib/rstudio/bin`) and issue the following shell commands (provided
+he/she has enough privilege to do so):
+
+```
+mkdir qt-moved
+mv libQt* qt-moved
+```
 
 
 ![Alt attribute text Here](wiki/images/Rplot.png)
