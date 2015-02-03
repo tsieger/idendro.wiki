@@ -14,8 +14,16 @@ installation instructions, providing in addition binary `qtbase` and
 In case of problems, please contact either the idendro author
 tomas.sieger@seznam.cz, or developers of the respective packages: TODO
 
+- [Title](#title)
+- [Big Title](#big-title)
+- [Medium Title](#medium-title) 
+- [Small Title](#small-title) 
+
+# Title
+
+
 - [Installation under Ubuntu](###installation-under-ubuntu)
-- [Installation under Mac OS X](###istallation-under-mac-os-x)
+- [Installation under Mac OS X](###installation-under-mac-os-x)
 - [Installation under Windows](###installation-under-windows)
 
 ### Installation under Ubuntu
