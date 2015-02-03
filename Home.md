@@ -22,9 +22,9 @@ tomas.sieger@seznam.cz, or developers of the respective packages: TODO
 # Title
 
 
-- [Installation under Ubuntu](###installation-under-ubuntu)
-- [Installation under Mac OS X](###installation-under-mac-os-x)
-- [Installation under Windows](###installation-under-windows)
+- [Installation under Ubuntu](#installation-under-ubuntu)
+- [Installation under Mac OS X](#installation-under-mac-os-x)
+- [Installation under Windows](#installation-under-windows)
 
 ### Installation under Ubuntu
 
