@@ -2,8 +2,12 @@
 
 ## Installation
 
-Here come instructions on how to install `idendro` and its dependencies
-(`Qt`, `qtbase`, `qtpaint`, and `cranvas`).
+Here come instructions on how to install [`idendro`](https://github.com/tsieger/idendro)
+and its dependencies
+([`Qt`](http://qt-project.org/), 
+[`qtbase`](https://github.com/ggobi/qtbase), 
+[`qtpaint`](https://github.com/ggobi/qtpaint), 
+and [`cranvas`](https://github.com/ggobi/cranvas)).
 
 The original installation instructions for the `idendro` dependencies
 can be found at https://github.com/ggobi/cranvas/wiki. 
@@ -11,20 +15,8 @@ The instructions below can be seen as an alternative for the original
 installation instructions, providing in addition binary `qtbase` and
 `qtpaint` packages for selected configurations.
 
-In case of problems, please contact either the idendro author
-tomas.sieger@seznam.cz, or developers of the respective packages: TODO
-
-- [Title](#title)
-- [Big Title](#big-title)
-- [Medium Title](#medium-title) 
-- [Small Title](#small-title) 
-
-# Title
-
-
-- [Installation under Ubuntu](#installation-under-ubuntu)
-- [Installation under Mac OS X](#installation-under-mac-os-x)
-- [Installation under Windows](#installation-under-windows)
+In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
+or the developers of the respective packages.
 
 ### Installation under Ubuntu
 
