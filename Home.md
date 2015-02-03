@@ -14,6 +14,10 @@ installation instructions, providing in addition binary `qtbase` and
 In case of problems, please contact either the idendro author
 tomas.sieger@seznam.cz, or developers of the respective packages: TODO
 
+[Installation under Ubuntu](###installation-under-ubuntu)
+[Installation under Mac OS X](###istallation-under-mac-os-x)
+[Installation under Windows](###installation-under-windows)
+
 ### Installation under Ubuntu
 
 (Tested under Ubuntu 14.04, both 32-bit and 64-bit)
@@ -216,9 +220,38 @@ Quit and restart R. Without the restart, `Qt` may not work properly, showing mul
 
 ### Installation under Windows
 
-Windows are not supported yet. See
-https://github.com/ggobi/cranvas/wiki for updates.
+(Tested under Windows 7 SP1 32bit, R 3.1.0, RTools 3.1.0.1942, cmake 2.8.11, Qt 5.2.0 with minGW 4.8.0, qmake 3.0 and windres 2.32.2)
 
+Followed instructions available from 
+https://github.com/ggobi/cranvas/wiki/Installation-under-windows-32-bit.
+
+You may need to make the following exceptions:
+
+* Do not use `g++` from RTools, but from MinGW, preferrably the one being 
+  a part of your Qt installation. It seems that Qt 4.x (at least 4.8.2) 
+  asks for a specific version of MinGW. Qt 5.x (at least 5.2.1) comes with 
+  its own copy of MinGW (not sure if it gets installed by default).
+  To be precise, the following environment variables settings were used:
+```
+CMAKE=C:\Program Files\CMake 2.8\bin\cmake.exe
+QMAKE=C:\Qt\Qt5.2.0\5.2.0\mingw48_32\bin
+RC_COMPILER=C:\Qt\Qt5.2.0\Tools\mingw48_32\bin\windres.exe
+PATH=C:\Qt\Qt5.2.0\Tools\mingw48_32\bin;
+    C:\Rtools\bin;
+    C:\Rtools\gcc-4.6.3\bin;
+    C:\Program Files\R\R-3.1.0\bin;
+    C:\Qt\Qt5.2.0\5.2.0\mingw48_32\bin;
+    C:\Strawberry\perl\bin;
+    C:\Strawberry\perl\site\bin;
+    C:\Strawberry\c\bin;
+    C:\Program Files\CMake 2.8\bin;
+    [...other directories...]
+```
+
+* If you run into linking problems of multiple definition of `_head_Qt5PrintSupport_dll`, 
+  `_head_Qt5XmlPatterns_dll`, and `_head_Qt5Test_dll`, you may want to disable support 
+  for the `Test`, `PrintSupport`, and `XmlPatterns` Qt modules in `src/CMakeFiles.txt` and
+  `kde-bindings/smoke/qt/CMakeFiles.txt`.
 
 ### Running from RStudio
 
