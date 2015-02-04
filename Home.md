@@ -128,7 +128,6 @@ Issue the following R command:
 ```
 
 
-
 ### Installation under Mac OS X
 
 (Tested under Mac OS X 10.8.4 on Mac Pro 5.1, and Mac OS X 10.8.3 on MacBook Pro 7.1)
@@ -222,7 +221,9 @@ Quit and restart R. Without the restart, `Qt` may not work properly, showing mul
 
 (Tested under Windows 7 SP1 32bit, R 3.1.0, RTools 3.1.0.1942, cmake 2.8.11, Qt 5.2.0 with minGW 4.8.0, qmake 3.0 and windres 2.32.2)
 
-Followed instructions available from 
+**1) Install `qtbase` and `qtpaint`**
+
+Please follow instructions available from 
 https://github.com/ggobi/cranvas/wiki/Installation-under-windows-32-bit.
 
 You may need to make the following exceptions:
@@ -252,6 +253,28 @@ PATH=C:\Qt\Qt5.2.0\Tools\mingw48_32\bin;
   `_head_Qt5XmlPatterns_dll`, and `_head_Qt5Test_dll`, you may want to disable support 
   for the `Test`, `PrintSupport`, and `XmlPatterns` Qt modules in `src/CMakeFiles.txt` and
   `kde-bindings/smoke/qt/CMakeFiles.txt`.
+  
+**2) Install `cranvas` (and its dependencies)**
+
+Issue the following R commands:
+
+```
+ install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
+ pkgs <- list(hadley = c('productplots', 'densityvis'))
+ for (repo in names(pkgs)) {
+   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
+ }
+ install_github('cranvas', 'ggobi', args="--no-multiarch")
+```
+
+**3) Install `idendro`**
+
+Issue the following R command:
+
+```
+ install_github('idendro', 'tsieger', args="--no-multiarch")
+```
+
 
 ### Running from RStudio
 
