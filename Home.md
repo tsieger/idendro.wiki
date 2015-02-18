@@ -32,7 +32,7 @@ or the developers of the respective packages.
 ## Example
 ## Example2
 
-[Installation under Ubuntu](#Installation under Ubuntu)
+[Installation under Ubuntu](#InstallationunderUbuntu)
 
 [Installation under Mac OS X](### Installation under Mac OS X)
 
