@@ -43,7 +43,7 @@ or the developers of the respective packages.
 
 [Running from RStudio](###RunningfromRStudio)
 
-### <a id="ubuntu"></a>Installation under Ubuntu ###
+<h3><a id="ubuntu"></a>Installation under Ubuntu</h3>
 
 (Tested under Ubuntu 14.04, both 32-bit and 64-bit)
 
