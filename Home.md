@@ -26,6 +26,8 @@ or proceed according to our alternative installation instructions
 In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
 or the developers of the respective packages.
 
+### Table of Contents
+
 [Installation under Ubuntu](#ubuntu)
 
 [Installation under Mac OS X](#mac)
@@ -33,6 +35,7 @@ or the developers of the respective packages.
 [Installation under Windows](#win)
 
 [Running from RStudio](#rstudio)
+
 
 ### <a name="ubuntu"></a>Installation under Ubuntu
 
