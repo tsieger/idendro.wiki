@@ -25,11 +25,18 @@ or proceed according to our alternative instructions given below.
 In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
 or the developers of the respective packages.
 
-[Installation under Ubuntu](###Installation under Ubuntu)
+# Table of Contents
+1. [Example](#example)
+2. [Example2](#example2)
 
-[Installation under Mac OS X](###Installation under Mac OS X)
+## Example
+## Example2
 
-[Installation under Windows](###Installation under Windows)
+[Installation under Ubuntu](### Installation under Ubuntu)
+
+[Installation under Mac OS X](### Installation under Mac OS X)
+
+[Installation under Windows](### Installation under Windows)
 
 [Running from RStudio](###RunningfromRStudio)
 
