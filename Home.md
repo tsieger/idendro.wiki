@@ -25,25 +25,11 @@ or proceed according to our alternative instructions given below.
 In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
 or the developers of the respective packages.
 
-# Table of Contents
-1. [Example](#example)
-2. [Example2](#example2)
-2. [Example 3](#example 3)
-2. [Example 3](#example3)
-
-## Example
-## Example2
-## Example 3
-
 [Installation under Ubuntu](#ubuntu)
+[Installation under Mac OS X](#mac)
+[Installation under Windows](#win)
+[Running from RStudio](#rstudio)
 
-[Installation under Mac OS X](### Installation under Mac OS X)
-
-[Installation under Windows](### Installation under Windows)
-
-[Running from RStudio](###RunningfromRStudio)
-
-<h3><a id="ubuntu2"></a>Installation under Ubuntu</h3>
 ### <a name="ubuntu"></a>Installation under Ubuntu
 
 (Tested under Ubuntu 14.04, both 32-bit and 64-bit)
@@ -152,7 +138,7 @@ Issue the following R command:
 ```
 
 
-### Installation under Mac OS X
+### <a name="mac"></a>Installation under Mac OS X
 
 (Tested under Mac OS X 10.8.4 on Mac Pro 5.1, and Mac OS X 10.8.3 on MacBook Pro 7.1)
 
@@ -239,7 +225,7 @@ Quit and restart R. Without the restart, `Qt` may not work properly, showing mul
 
 
 
-### Installation under Windows
+### <a name="win"></a>Installation under Windows
 
 To install on 64 bit Windows, please refer to the 
 [official `cranvas` installation instructions](http://cranvas.org/download.html). 
@@ -302,7 +288,7 @@ Issue the following R command:
 ```
 
 
-### Running from RStudio
+### <a name="rstudio"></a>Running from RStudio
 
 When installing/running from within RStudio, one may experience
 problems loading/running `qtbase`. This can be caused by the fact that
@@ -319,7 +305,3 @@ he/she has enough privilege to do so):
 mkdir qt-moved
 mv libQt* qt-moved
 ```
-
-
-![Alt attribute text Here](wiki/images/Rplot.png)
-
