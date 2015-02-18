@@ -18,16 +18,20 @@ Basically, `idendro` can be installed using the following R commands:
 Prior to this, [`qtbase`](https://github.com/ggobi/qtbase), 
 [`qtpaint`](https://github.com/ggobi/qtpaint), 
 and [`cranvas`](https://github.com/ggobi/cranvas) must be installed. 
-To do so, please follow the newly available 
+To do so, please follow the 
 [official `cranvas` installation instructions](http://cranvas.org/download.html),
-or proceed according to our alternative instructions given below.
+or proceed according to our alternative installation instructions 
+(slightly more detailed in some aspects) given below.
 
 In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
 or the developers of the respective packages.
 
 [Installation under Ubuntu](#ubuntu)
+
 [Installation under Mac OS X](#mac)
+
 [Installation under Windows](#win)
+
 [Running from RStudio](#rstudio)
 
 ### <a name="ubuntu"></a>Installation under Ubuntu
