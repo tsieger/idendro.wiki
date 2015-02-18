@@ -9,20 +9,33 @@ and its dependencies
 [`qtpaint`](https://github.com/ggobi/qtpaint), 
 and [`cranvas`](https://github.com/ggobi/cranvas)).
 
-The original installation instructions for the `idendro` dependencies
-can be found at https://github.com/ggobi/cranvas/wiki. 
-The instructions below can be seen as an alternative for the original
-installation instructions, providing in addition binary `qtbase` and
-`qtpaint` packages for selected configurations.
+Basically, `idendro` can be installed using the following R commands:
+```
+ library(devtools)
+ install_github('idendro', 'tsieger', args="--no-multiarch")
+```
+
+Prior to this, [`qtbase`](https://github.com/ggobi/qtbase), 
+[`qtpaint`](https://github.com/ggobi/qtpaint), 
+and [`cranvas`](https://github.com/ggobi/cranvas)) must be installed. 
+To do so, please follow the newly available 
+[official `cranvas` installation instructions](http://cranvas.org/download.html),
+or proceed according to our alternative instructions given below.
 
 In case of problems, please contact either the [idendro author](mailto:tomas.sieger@seznam.cz)
 or the developers of the respective packages.
 
+[Installation under Ubuntu](###installationunderubuntu)
+
+[Installation under Mac OS X](###installationunderMacOSX)
+
+[Installation under Windows](###InstallationunderWindows)
+
+[Running from RStudio](###RunningfromRStudio)
+
 ### Installation under Ubuntu
 
 (Tested under Ubuntu 14.04, both 32-bit and 64-bit)
-
-There are binary images of built for R 3(.1.0): TODO
 
 **0) [Optional:] Install latex (if not installed already)**
 
@@ -132,8 +145,6 @@ Issue the following R command:
 
 (Tested under Mac OS X 10.8.4 on Mac Pro 5.1, and Mac OS X 10.8.3 on MacBook Pro 7.1)
 
-There are binary images of built for R 3(.1.0): TODO
-
 **1) Install Qt**
 
 * install Xcode from App Store
@@ -218,6 +229,10 @@ Quit and restart R. Without the restart, `Qt` may not work properly, showing mul
 
 
 ### Installation under Windows
+
+To install on 64 bit Windows, please refer to the 
+[official `cranvas` installation instructions](http://cranvas.org/download.html). 
+The instructions below are relevant for 32 bit Windows only.
 
 (Tested under Windows 7 SP1 32bit, R 3.1.0, RTools 3.1.0.1942, cmake 2.8.11, Qt 5.2.0 with minGW 4.8.0, qmake 3.0 and windres 2.32.2)
 
