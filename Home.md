@@ -28,9 +28,12 @@ or the developers of the respective packages.
 # Table of Contents
 1. [Example](#example)
 2. [Example2](#example2)
+2. [Example 3](#example 3)
+2. [Example 3](#example3)
 
 ## Example
 ## Example2
+## Example 3
 
 [Installation under Ubuntu](#InstallationunderUbuntu)
 
