@@ -12,7 +12,7 @@ and [`cranvas`](https://github.com/ggobi/cranvas)).
 Basically, `idendro` can be installed using the following R commands:
 ```
  library(devtools)
- install_github('idendro', 'tsieger', args="--no-multiarch")
+ install_github('tsieger/idendro', args="--no-multiarch")
 ```
 
 Prior to this, [`qtbase`](https://github.com/ggobi/qtbase), 
