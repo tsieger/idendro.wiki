@@ -11,6 +11,7 @@ and [`cranvas`](https://github.com/ggobi/cranvas)).
 
 Basically, `idendro` can be installed using the following R commands:
 ```
+ if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
  library(devtools)
  install_github('tsieger/idendro', args="--no-multiarch")
 ```
@@ -83,7 +84,7 @@ Issue the following R commands:
 ```
  if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
  library(devtools)
- install_github('qtbase', 'ggobi', ref='qt4')
+ install_github('ggobi/qtbase@qt4')
 ```
  
 **b) In case you have Qt5 installed:**
@@ -104,7 +105,7 @@ Then issue the following R commands:
 ```
  if (!require('devtools')) install.packages('devtools')  # needs Curl for RCurl
  library(devtools)
- install_github('qtbase', 'ggobi')
+ install_github('ggobi/qtbase')
 ```
 
 Note: if you have more versions of Qt5 installed, you may want to temporarily 
@@ -115,12 +116,12 @@ not accidentally link against these.
 
 **a) In case you have Qt4 installed, issue the following R command:**
 ```
- install_github('qtpaint', 'ggobi', ref='5a2a582')
+ install_github('ggobi/qtpaint@5a2a582')
 ```
 
 **b) In case you have Qt5 installed, issue the following R command:**
 ```
- install_github('qtpaint', 'ggobi')
+ install_github('ggobi/qtpaint')
 ```
 
 **4) Install `cranvas` (and its dependencies)**
@@ -129,11 +130,8 @@ Issue the following R commands:
 
 ```
  install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
- pkgs <- list(hadley = c('productplots', 'densityvis'))
- for (repo in names(pkgs)) {
-   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
- }
- install_github('cranvas', 'ggobi', args="--no-multiarch")
+ install_github(c('hadley/productplots', 'hadley/densityvis'))
+ install_github('ggobi/cranvas', args="--no-multiarch")
 ```
 
 **5) Install `idendro`**
@@ -141,7 +139,7 @@ Issue the following R commands:
 Issue the following R command:
 
 ```
- install_github('idendro', 'tsieger', args="--no-multiarch")
+ install_github('tsieger/idendro', args="--no-multiarch")
 ```
 
 
@@ -179,22 +177,22 @@ library(devtools)
 
 Install `qtbase` and `qtpaint`:
 ```
-install_github('qtbase', 'ggobi', ref='qt4')
-install_github('qtpaint', 'ggobi', ref='5a2a582')
+install_github('ggobi/qtbase@qt4')
+install_github('ggobi/qtpaint@5a2a582')
 ```
 
 Note: in case a problem with `texi2dvi` arises, disable building vignettes:
 
 ```
-install_github('qtbase', 'ggobi', ref='qt4', build_vignettes=FALSE)
-install_github('qtpaint', 'ggobi', ref='5a2a582', build_vignettes=FALSE)
+install_github('ggobi/qtbase@qt4', build_vignettes=FALSE)
+install_github('ggobi/qtpaint@5a2a582', build_vignettes=FALSE)
 ```
 
 Note: in case a problem with wrong architecture appears, supply the `args="--no-multiarch"` argument to `install_github`:
 
 ```
-install_github('qtbase', 'ggobi', ref='qt4', args="--no-multiarch")
-install_github('qtpaint', 'ggobi', ref='5a2a582', args="--no-multiarch")
+install_github('ggobi/qtbase@qt4', args="--no-multiarch")
+install_github('ggobi/qtpaint@5a2a582', args="--no-multiarch")
 ```
 
 Note: if you get errors like `smokedata.cpp:6646: error: QDBusServer was not
@@ -206,11 +204,8 @@ Issue the following R commands:
 
 ```
  install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
- pkgs <- list(hadley = c('productplots', 'densityvis'))
- for (repo in names(pkgs)) {
-   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
- }
- install_github('cranvas', 'ggobi', args="--no-multiarch")
+ install_github(c('hadley/productplots', 'hadley/densityvis'))
+ install_github('ggobi/cranvas', args="--no-multiarch")
 ```
 
 Note: the `--no-multiarch` argument is necessary - otherwise R will 
@@ -222,7 +217,7 @@ try to build both the 64-bit and 32-bit versions (and building the 32-bit versio
 Issue the following R command:
 
 ```
- install_github('idendro', 'tsieger', args="--no-multiarch")
+ install_github('tsieger/idendro', args="--no-multiarch")
 ```
 
 **5) Restart R**
@@ -279,11 +274,8 @@ Issue the following R commands:
 
 ```
  install.packages(c('scales', 'tourr', 'objectSignals', 'objectProperties', 'plumbr','SearchTrees')) # install scales from CRAN
- pkgs <- list(hadley = c('productplots', 'densityvis'))
- for (repo in names(pkgs)) {
-   for (pkg in pkgs[[repo]]) install_github(pkg, repo)
- }
- install_github('cranvas', 'ggobi', args="--no-multiarch")
+ install_github(c('hadley/productplots', 'hadley/densityvis'))
+ install_github('ggobi/cranvas', args="--no-multiarch")
 ```
 
 **3) Install `idendro`**
@@ -291,7 +283,7 @@ Issue the following R commands:
 Issue the following R command:
 
 ```
- install_github('idendro', 'tsieger', args="--no-multiarch")
+ install_github('tsieger/idendro', args="--no-multiarch")
 ```
 
 
